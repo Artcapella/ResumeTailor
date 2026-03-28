@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(ls \"c:/Users/cayde/Desktop/ResumeTailor/resumeforge/{docs,backend/{api,services,models,templates,prompts,utils},frontend\")",
+      "Bash(find \"c:/Users/cayde/Desktop/ResumeTailor/resumeforge/{docs,backend\" -maxdepth 5)",
+      "Bash(python -m pip install -r requirements.txt --quiet)",
+      "Bash(python -c \":*)",
+      "Bash(python -m pytest tests/test_core.py -v)",
+      "Bash(python -m pytest ../tests/test_core.py -v)",
+      "Bash(npm install:*)",
+      "Read(//c/Users/cayde/.claude/projects/c--Users-cayde-Desktop-ResumeTailor/memory/**)",
+      "Bash(powershell -Command \":*)",
+      "Bash(npm run:*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\cayde\\Desktop\\ResumeTailor\\resumeforge\\{docs,backend",
+      "c:\\Users\\cayde\\.claude\\projects\\c--Users-cayde-Desktop-ResumeTailor\\memory"
+    ]
+  }
+}
